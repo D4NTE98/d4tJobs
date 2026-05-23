@@ -1,0 +1,2 @@
+PlayerJobs = {}
+ActionCooldowns = {}
